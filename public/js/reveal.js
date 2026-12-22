@@ -110,7 +110,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     4. Cursor Spotlight on Dark Bento Lab Cards
+     4. Cursor Spotlight & Lab Walkthrough Video Control
      ------------------------------------------------------------------------ */
   document.querySelectorAll("[data-spotlight]").forEach((card) => {
     card.addEventListener("mousemove", (e) => {
@@ -119,6 +119,20 @@
       card.style.setProperty("--my", `${e.clientY - rect.top}px`);
     });
   });
+
+  const labVideo = document.getElementById("labTourVideo");
+  const labVideoToggle = document.getElementById("labVideoToggle");
+  if (labVideo && labVideoToggle) {
+    labVideoToggle.addEventListener("click", () => {
+      if (labVideo.paused) {
+        labVideo.play();
+        labVideoToggle.textContent = "Pause";
+      } else {
+        labVideo.pause();
+        labVideoToggle.textContent = "Play";
+      }
+    });
+  }
 
   /* ------------------------------------------------------------------------
      5. Scroll Reveal & Animated Metric Counters
@@ -167,6 +181,11 @@
   const lbDesc = document.getElementById("lbDesc");
 
   function renderVisualTile(item) {
+    if (item.video) {
+      return `
+        <span class="gallery-video-tag">Lab Video Tour</span>
+        <video src="${esc(item.video)}" poster="${esc(item.poster || item.image || "")}" autoplay loop muted playsinline preload="metadata"></video>`;
+    }
     if (item.image) {
       return `<img src="${esc(item.image)}" alt="${esc(item.title)}" loading="lazy" />`;
     }
@@ -231,7 +250,9 @@
     lbTitle.textContent = item.title;
     lbMeta.textContent = `${item.date}  •  ${item.location}`;
     lbDesc.textContent = item.description;
-    if (item.image) {
+    if (item.video) {
+      lbMediaWrap.innerHTML = `<video src="${esc(item.video)}" poster="${esc(item.poster || "")}" controls autoplay loop playsinline style="width:100%; max-height:60vh; background:#030916; display:block;"></video>`;
+    } else if (item.image) {
       lbMediaWrap.innerHTML = `<img src="${esc(item.image)}" alt="${esc(item.title)}" style="width:100%; max-height:58vh; object-fit:contain; background:#030916;" />`;
     } else {
       lbMediaWrap.innerHTML = `<div style="height:280px;">${renderVisualTile(item)}</div>`;

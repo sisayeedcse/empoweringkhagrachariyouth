@@ -208,55 +208,82 @@
           <button class="btn btn-gold" id="openSpecsBtn" type="button">Inspect Full 33-Item Manifest</button>
         </div>
 
-        <div class="bento-grid">
-          <article class="bento-card span-7 reveal-up" data-spotlight>
-            <span class="bento-kicker">Computing &amp; Live Teaching</span>
-            <h3>10 Intel Core i5 Workstations + 50" Smart Display</h3>
-            <p>Nine dedicated student workstations (supporting 18 learners in collaborative pairs) plus an instructor station with dedicated GeForce graphics wired to a 50-inch borderless smart TV for crystal-clear demonstrations.</p>
-            <div class="spec-chips">
-              <span class="spec-chip">10× Intel Core i5 8th Gen</span>
-              <span class="spec-chip">Gigabyte H310M M.2</span>
-              <span class="spec-chip">8GB DDR4 • 120GB SSD + 500GB HDD</span>
-              <span class="spec-chip">10× 22" HD Monitors</span>
-              <span class="spec-chip">50" Borderless Smart TV</span>
+        <div class="lab-layout">
+          <!-- Featured Real Lab Walkthrough Video -->
+          <article class="lab-video-card reveal-up">
+            <div class="lab-video-frame">
+              <video
+                id="labTourVideo"
+                src="/assets/gallery/lab-walkthrough.mp4"
+                poster="/assets/gallery/lab-walkthrough-poster.jpg"
+                autoplay
+                loop
+                muted
+                playsinline
+                preload="metadata"
+              ></video>
+              <div class="lab-video-overlay">
+                <span class="video-live-pill">Real Lab Footage • Manikchari</span>
+                <button class="video-ctrl-btn" id="labVideoToggle" type="button" aria-label="Pause or play lab tour video">Pause</button>
+              </div>
+            </div>
+            <div class="lab-video-caption">
+              <strong>Live Walkthrough of the Commissioned IT Lab</strong>
+              <span>10 powered workstations, 50" smart display, LAN rack &amp; anti-dust flooring inside Manikchari English School.</span>
             </div>
           </article>
 
-          <article class="bento-card span-5 reveal-up" data-spotlight>
-            <span class="bento-kicker">Zero Net Carbon Backbone</span>
-            <h3>1,845 Wp Solar &amp; LiFePO4 Power</h3>
-            <p>Engineered to overcome rural grid instability with high-efficiency bifacial panels, surge protection, and long-life lithium storage.</p>
-            <div class="spec-chips">
-              <span class="spec-chip green">3× 615WP Longi Bifacial PV</span>
-              <span class="spec-chip green">Sako 2KVA Hybrid Inverter</span>
-              <span class="spec-chip green">Li-Max 12.8V 200Ah LiFePO4</span>
-              <span class="spec-chip">Suntree DC Box &amp; Schneider MCB</span>
-            </div>
-          </article>
+          <!-- 2x2 Architectural Bento Specs -->
+          <div class="lab-bento-stack">
+            <article class="bento-card reveal-up" data-spotlight>
+              <span class="bento-kicker">Computing &amp; Live Teaching</span>
+              <h3>10 Intel Core i5 Workstations + 50" Smart Display</h3>
+              <p>Nine dedicated student workstations (supporting 18 learners in collaborative pairs) plus an instructor station with dedicated GeForce graphics wired to a 50-inch borderless smart TV for crystal-clear demonstrations.</p>
+              <div class="spec-chips">
+                <span class="spec-chip">10× Intel Core i5 8th Gen</span>
+                <span class="spec-chip">Gigabyte H310M M.2</span>
+                <span class="spec-chip">8GB DDR4 • 120GB SSD + 500GB HDD</span>
+                <span class="spec-chip">10× 22" HD Monitors</span>
+                <span class="spec-chip">50" Borderless Smart TV</span>
+              </div>
+            </article>
 
-          <article class="bento-card span-6 reveal-up" data-spotlight>
-            <span class="bento-kicker">Networking &amp; Security</span>
-            <h3>Enterprise LAN &amp; Protected Space</h3>
-            <p>High-speed fiber termination and wired 16-port distribution ensure every workstation stays connected for web development, research, and hands-on networking lessons.</p>
-            <div class="spec-chips">
-              <span class="spec-chip">TP-Link XPON Fiber ONU</span>
-              <span class="spec-chip">AC750 Dual-Band Router</span>
-              <span class="spec-chip">16-Port Ethernet Switch</span>
-              <span class="spec-chip">Ezviz H6c 2K Security Camera</span>
-            </div>
-          </article>
+            <article class="bento-card reveal-up" data-spotlight>
+              <span class="bento-kicker">Zero Net Carbon Backbone</span>
+              <h3>1,845 Wp Solar &amp; LiFePO4 Power</h3>
+              <p>Engineered to overcome rural grid instability with high-efficiency bifacial panels, surge protection, and long-life lithium storage.</p>
+              <div class="spec-chips">
+                <span class="spec-chip green">3× 615WP Longi Bifacial PV</span>
+                <span class="spec-chip green">Sako 2KVA Hybrid Inverter</span>
+                <span class="spec-chip green">Li-Max 12.8V 200Ah LiFePO4</span>
+                <span class="spec-chip">Suntree DC Box &amp; Schneider MCB</span>
+              </div>
+            </article>
 
-          <article class="bento-card span-6 reveal-up" data-spotlight>
-            <span class="bento-kicker">Classroom Ergonomics &amp; Stewardship</span>
-            <h3>Purpose-Built Environment &amp; 5-Year Care</h3>
-            <p>Outfitted with ergonomic desks and chairs, anti-dust lab flooring, steel document storage, and a formal 5-year institutional agreement between Premier University and Manikchari English School.</p>
-            <div class="spec-chips">
-              <span class="spec-chip">9 Student Desks + 1 Instructor Desk</span>
-              <span class="spec-chip">336 sq. ft. Anti-Dust Mat</span>
-              <span class="spec-chip">Steel Document Locker</span>
-              <span class="spec-chip green">5-Year Joint Governance</span>
-            </div>
-          </article>
+            <article class="bento-card reveal-up" data-spotlight>
+              <span class="bento-kicker">Networking &amp; Security</span>
+              <h3>Enterprise LAN &amp; Protected Space</h3>
+              <p>High-speed fiber termination and wired 16-port distribution ensure every workstation stays connected for web development, research, and hands-on networking lessons.</p>
+              <div class="spec-chips">
+                <span class="spec-chip">TP-Link XPON Fiber ONU</span>
+                <span class="spec-chip">AC750 Dual-Band Router</span>
+                <span class="spec-chip">16-Port Ethernet Switch</span>
+                <span class="spec-chip">Ezviz H6c 2K Security Camera</span>
+              </div>
+            </article>
+
+            <article class="bento-card reveal-up" data-spotlight>
+              <span class="bento-kicker">Classroom Ergonomics &amp; Stewardship</span>
+              <h3>Purpose-Built Environment &amp; 5-Year Care</h3>
+              <p>Outfitted with ergonomic desks and chairs, anti-dust lab flooring, steel document storage, and a formal 5-year institutional agreement between Premier University and Manikchari English School.</p>
+              <div class="spec-chips">
+                <span class="spec-chip">9 Student Desks + 1 Instructor Desk</span>
+                <span class="spec-chip">336 sq. ft. Anti-Dust Mat</span>
+                <span class="spec-chip">Steel Document Locker</span>
+                <span class="spec-chip green">5-Year Joint Governance</span>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>

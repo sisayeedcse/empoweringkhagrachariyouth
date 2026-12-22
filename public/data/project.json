@@ -36,14 +36,16 @@
       "id": "workstations",
       "category": "lab",
       "featured": false,
-      "image": "",
+      "image": "/assets/gallery/lab-workstations-real.jpg",
+      "video": "/assets/gallery/lab-walkthrough.mp4",
+      "poster": "/assets/gallery/lab-walkthrough-poster.jpg",
       "visualTheme": "computing",
-      "badge": "10 Core i5 Systems",
-      "title": "10-Workstation Computing & Coding Suite",
-      "subtitle": "9 Student Stations + 1 Instructor Station + 50\" Smart TV",
+      "badge": "Live Lab Walkthrough",
+      "title": "Inside the Manikchari IT Lab — Live Walkthrough",
+      "subtitle": "10 Core i5 Workstations + 50\" Smart TV • Manikchari English School",
       "date": "Installed Dec 2026",
-      "location": "336 sq. ft. Dedicated IT Lab Room",
-      "description": "Ten brand-new Intel Core i5 8th Gen workstations (8GB DDR4, 120GB SSD + 500GB HDD, 22\" HD monitors) networked over wired Ethernet and paired with a 50-inch borderless smart display for live Bangla-first demonstrations."
+      "location": "Manikchari English School, Khagrachari",
+      "description": "Real walkthrough footage inside the newly commissioned 336 sq. ft. IT lab featuring ten Intel Core i5 workstations, 22-inch displays, dedicated desks and chairs, wired LAN rack, steel locker cabinet, and the 50-inch borderless smart classroom TV."
     },
     {
       "id": "solar",
