@@ -1,0 +1,6 @@
+Resources/
+local_data/
+__pycache__/
+*.pyc
+.env
+.vercel/

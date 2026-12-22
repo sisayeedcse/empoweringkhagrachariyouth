@@ -1,0 +1,194 @@
+{
+  "project": {
+    "name": "Empowering Khagrachari Youth",
+    "fullTitle": "Empowering Khagrachari Youth: Equipping Bangladeshi Youth with Future-Ready Tech Skills, Achieving Three-Zero Sustainability",
+    "grant": "IEEE Computer Society Broadening Participation in Computing (2026)",
+    "grantUrl": "https://www.computer.org/about/humanitarian-impact/broaden-participation#projects",
+    "inaugurationDate": "27 December 2026",
+    "partnershipTerm": "2026 – 2031 (5-Year Commitment)",
+    "hostSchool": "Manikchari English School",
+    "location": "Manikchari, Khagrachari, Chattogram Division, Bangladesh"
+  },
+  "gallery": [
+    {
+      "id": "nameplate",
+      "category": "branding",
+      "featured": true,
+      "image": "/assets/gallery/official-nameplate.jpg",
+      "title": "Official Lab Room Plaque — Empowering Khagrachari Youth",
+      "subtitle": "Permanent Brand Identity • Manikchari English School IT Lab",
+      "date": "December 2026",
+      "location": "Manikchari English School, Khagrachari",
+      "description": "Our official permanent lab plaque unifying the IEEE Computer Society, Premier University, IEEE PUSB, and IEEE CS PU Student Branch Chapter seals—marking the Manikchari IT Lab as a dedicated humanitarian center for Three-Zero Sustainability."
+    },
+    {
+      "id": "banner",
+      "category": "inauguration",
+      "featured": true,
+      "image": "/assets/gallery/inauguration-banner.jpg",
+      "title": "Grand Inauguration Ceremony Banner",
+      "subtitle": "27 December 2026 • Sunday • Official Launch Reveal",
+      "date": "27 December 2026",
+      "location": "Manikchari English School, Khagrachari",
+      "description": "Unveiling the solar-powered IT lab with local community leaders, Manikchari English School leadership, Premier University delegates, and IEEE Computer Society Student Branch Chapter volunteers."
+    },
+    {
+      "id": "workstations",
+      "category": "lab",
+      "featured": false,
+      "image": "",
+      "visualTheme": "computing",
+      "badge": "10 Core i5 Systems",
+      "title": "10-Workstation Computing & Coding Suite",
+      "subtitle": "9 Student Stations + 1 Instructor Station + 50\" Smart TV",
+      "date": "Installed Dec 2026",
+      "location": "336 sq. ft. Dedicated IT Lab Room",
+      "description": "Ten brand-new Intel Core i5 8th Gen workstations (8GB DDR4, 120GB SSD + 500GB HDD, 22\" HD monitors) networked over wired Ethernet and paired with a 50-inch borderless smart display for live Bangla-first demonstrations."
+    },
+    {
+      "id": "solar",
+      "category": "solar",
+      "featured": false,
+      "image": "",
+      "visualTheme": "solar",
+      "badge": "1,845 Wp Solar + LiFePO4",
+      "title": "Three-Zero Clean Solar Power Array",
+      "subtitle": "Zero Net Carbon Infrastructure for Rural Hill Tracts",
+      "date": "Commissioned Dec 2026",
+      "location": "Manikchari English School Rooftop",
+      "description": "Three 615WP Longi N-Type bifacial double-glass solar panels paired with a 2KVA Sako E-SUN hybrid inverter, Suntree 1000V DC protection, Schneider AC breaker, and a 12.8V 200Ah LiFePO4 lithium battery (2.56 kWh)."
+    },
+    {
+      "id": "community",
+      "category": "inauguration",
+      "featured": false,
+      "image": "",
+      "visualTheme": "community",
+      "badge": "Youth-Led Tech Club",
+      "title": "Manikchari Youth Tech Club & Cohort 1",
+      "subtitle": "Sustaining Rural & Indigenous Innovation Beyond Training",
+      "date": "Launching Jan 2027",
+      "location": "Manikchari, Khagrachari",
+      "description": "A student-led community tech club established at Manikchari English School so youth continue building websites, Python tools, and AI-assisted community projects together across future cohorts."
+    }
+  ],
+  "curriculum": [
+    {
+      "num": "01",
+      "title": "Computer & Digital Literacy",
+      "classes": "Classes 1–5",
+      "focus": "Confident first steps for zero-experience learners in Bangla",
+      "lessons": [
+        "Class 1 — Introduction to Computers, Lab Parts & Safe Startup",
+        "Class 2 — Mouse Control, Keyboarding & Bangla/English Typing",
+        "Class 3 — Windows Navigation, Folders & File Management",
+        "Class 4 — Internet Exploration & Safe Web Browsing",
+        "Class 5 — Professional Email & Digital Safety Essentials"
+      ]
+    },
+    {
+      "num": "02",
+      "title": "Networks & MS Office Suite",
+      "classes": "Classes 6–10",
+      "focus": "Real classroom LAN hardware & everyday workplace productivity",
+      "lessons": [
+        "Class 6 — Computer Networks, Wi-Fi, LAN, Router, Switch & IPs",
+        "Class 7 — Connectivity, Strong Passwords & Online Privacy",
+        "Class 8 — MS Word: Creating & Formatting Documents",
+        "Class 9 — MS Excel: Tables, Data Entry, SUM & AVERAGE",
+        "Class 10 — MS PowerPoint: Designing Clean Visual Presentations"
+      ]
+    },
+    {
+      "num": "03",
+      "title": "HTML5 — Build Your First Website",
+      "classes": "Classes 11–14",
+      "focus": "Students study this live project portal's real HTML structure",
+      "lessons": [
+        "Class 11 — How Websites Work & Writing Your First HTML Page",
+        "Class 12 — Headings, Paragraphs, Lists & Personal Bio Page",
+        "Class 13 — Images, Links & Tables for a Khagrachari School Page",
+        "Class 14 — HTML Forms & Student Registration Mini-Project"
+      ]
+    },
+    {
+      "num": "04",
+      "title": "CSS3 — Branded Visual Design",
+      "classes": "Classes 15–17",
+      "focus": "Color palettes, Flexbox/Grid & responsive mobile layouts",
+      "lessons": [
+        "Class 15 — CSS Colors, Typography & Branded Themes",
+        "Class 16 — Spacing, Borders, Alignment & Card Layouts",
+        "Class 17 — Responsive Web Design for Desktop & Mobile Screens"
+      ]
+    },
+    {
+      "num": "05",
+      "title": "Python Programming Foundations",
+      "classes": "Classes 18–22",
+      "focus": "Logical thinking & real problem-solving in Python",
+      "lessons": [
+        "Class 18 — Introduction to Python, Variables & Data Types",
+        "Class 19 — Input, Output, Operators & Calculator App",
+        "Class 20 — Conditional Logic (If / Else) Grading Calculator",
+        "Class 21 — Loops & Lists for Automation and Score Tracking",
+        "Class 22 — Functions & Interactive Quiz Mini-Project"
+      ]
+    },
+    {
+      "num": "06",
+      "title": "MySQL — Database Fundamentals",
+      "classes": "Classes 23–24",
+      "focus": "Storing and querying real structured information",
+      "lessons": [
+        "Class 23 — Relational Databases & Creating a Student Table",
+        "Class 24 — Core SQL Commands: Insert, Search, Update & Delete"
+      ]
+    },
+    {
+      "num": "07",
+      "title": "AI Literacy, Capstone & Tech Club",
+      "classes": "Classes 25–26",
+      "focus": "Responsible AI prompting, final showcase & Youth Tech Club launch",
+      "lessons": [
+        "Class 25 — AI Assistants (ChatGPT, Claude, Gemini) & Capstone Build",
+        "Class 26 — Final Project Presentations & Manikchari Youth Tech Club Induction"
+      ]
+    }
+  ],
+  "equipment": [
+    { "no": 1, "group": "Computing", "name": "Motherboard", "model": "Gigabyte H310M M.2 9th Gen Micro ATX", "qty": "10" },
+    { "no": 2, "group": "Computing", "name": "Processor", "model": "Intel Core i5 8th Gen", "qty": "10" },
+    { "no": 3, "group": "Computing", "name": "RAM", "model": "Adata 8GB DDR4 2666MHz", "qty": "10" },
+    { "no": 4, "group": "Computing", "name": "Primary SSD", "model": "120GB SATA SSD", "qty": "10" },
+    { "no": 5, "group": "Computing", "name": "Secondary HDD", "model": "500GB SATA Harddisk", "qty": "10" },
+    { "no": 6, "group": "Computing", "name": "PC Casing", "model": "Value Top ATX", "qty": "10" },
+    { "no": 7, "group": "Computing", "name": "Monitor", "model": "Smart 22\" Display", "qty": "10" },
+    { "no": 8, "group": "Computing", "name": "Peripherals", "model": "A4Tech Wired Keyboard & Mouse", "qty": "10" },
+    { "no": 9, "group": "Computing", "name": "Graphics Card", "model": "GeForce GT 610 2GB GDDR3 (Instructor)", "qty": "1" },
+    { "no": 10, "group": "Display", "name": "Smart TV", "model": "General Smart TV 50\" Borderless", "qty": "1" },
+    { "no": 11, "group": "Network", "name": "Fiber ONU", "model": "TP-Link Aginet ONU XPON", "qty": "1" },
+    { "no": 12, "group": "Network", "name": "Dual-Band Router", "model": "TP-Link AC750 (Archer C24)", "qty": "1" },
+    { "no": 13, "group": "Network", "name": "Ethernet Switch", "model": "TP-Link 16-Port Switch (TL-SF1016D)", "qty": "1" },
+    { "no": 14, "group": "Security", "name": "Smart Camera", "model": "Ezviz Smart Home Camera H6c 2K 3MP", "qty": "1" },
+    { "no": 15, "group": "Security", "name": "Memory Card", "model": "Unit Memory Card 64GB", "qty": "1" },
+    { "no": 16, "group": "Network", "name": "Router Stand", "model": "Micon Wall Mount Router Stand Steel", "qty": "1" },
+    { "no": 17, "group": "Display", "name": "TV Mount", "model": "Heavy-Duty Wall Mount for 50\" TV", "qty": "1" },
+    { "no": 18, "group": "Display", "name": "HDMI Cable", "model": "FJ Gear HDMI Cable 5m", "qty": "1" },
+    { "no": 19, "group": "Furniture", "name": "Student Tables", "model": "Single Size Student Desk (24\" × 18\")", "qty": "9" },
+    { "no": 20, "group": "Furniture", "name": "Instructor Table", "model": "Office Table (42\" × 24\" × 30\")", "qty": "1" },
+    { "no": 21, "group": "Furniture", "name": "Student Chairs", "model": "Shakura Ergonomic Chair", "qty": "9" },
+    { "no": 22, "group": "Furniture", "name": "Instructor Chair", "model": "PIPE SOFA Chair", "qty": "1" },
+    { "no": 23, "group": "Furniture", "name": "Cabinet", "model": "Document Locker (30\" × 36\" × 16\")", "qty": "1" },
+    { "no": 24, "group": "Facility", "name": "Floor Mat", "model": "336 sq. ft. Anti-Dust Lab Flooring", "qty": "1" },
+    { "no": 25, "group": "Electrical", "name": "Switch Boards", "model": "Socket + 2-Gang Board + 1.5 Wire Coil", "qty": "22" },
+    { "no": 26, "group": "Solar", "name": "Solar Panels", "model": "615WP Longi N-Type Bifacial Double Glass", "qty": "3" },
+    { "no": 27, "group": "Solar", "name": "Hybrid Inverter", "model": "Sako E-SUN 2KVA (2000W) Single Phase", "qty": "1" },
+    { "no": 28, "group": "Solar", "name": "AC Breaker", "model": "Schneider AC MCB (DP, 20A)", "qty": "1" },
+    { "no": 29, "group": "Solar", "name": "DC Combiner Box", "model": "Suntree 2.00 KW incl. 20A DP MCB 1000V DC", "qty": "1" },
+    { "no": 30, "group": "Solar", "name": "PV Mounting", "model": "MS Structure with MS Guide Rail", "qty": "1" },
+    { "no": 31, "group": "Solar", "name": "DC Cabling", "model": "Solar DC Cable (1×4rm), 1000V", "qty": "As Required" },
+    { "no": 32, "group": "Solar", "name": "LiFePO4 Battery", "model": "Li-Max 12.8V 200Ah LiFePO4 (2.56 kWh)", "qty": "1" },
+    { "no": 33, "group": "Solar", "name": "Installation Kit", "model": "Royal Bolts, Conduits, Lugs & Accessories", "qty": "As Required" }
+  ]
+}
