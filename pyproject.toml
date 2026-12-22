@@ -1,0 +1,11 @@
+[project]
+name = "empowering-khagrachari-youth"
+version = "1.0.0"
+description = "Empowering Khagrachari Youth - IEEE Computer Society BPC 2026 Portal"
+requires-python = ">=3.11"
+dependencies = [
+  "psycopg[binary]>=3.2.0",
+]
+
+[tool.vercel]
+entrypoint = "api.index:handler"
