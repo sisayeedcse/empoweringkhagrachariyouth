@@ -997,6 +997,21 @@ a {
   font-size: 0.93rem;
 }
 
+.bento-photo-pair {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 0.65rem;
+  margin: 0.85rem 0 1.1rem;
+}
+
+.bento-photo-pair img {
+  width: 100%;
+  height: 112px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
 .spec-chips {
   display: flex;
   flex-wrap: wrap;

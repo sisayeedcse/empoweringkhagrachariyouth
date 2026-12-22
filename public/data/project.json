@@ -51,14 +51,14 @@
       "id": "solar",
       "category": "solar",
       "featured": false,
-      "image": "",
+      "image": "/assets/gallery/solar-rooftop-array.jpg",
       "visualTheme": "solar",
       "badge": "1,845 Wp Solar + LiFePO4",
       "title": "Three-Zero Clean Solar Power Array",
-      "subtitle": "Zero Net Carbon Infrastructure for Rural Hill Tracts",
+      "subtitle": "3× 615WP Longi Bifacial Panels • Manikchari IT Lab Roof",
       "date": "Commissioned Dec 2026",
       "location": "Manikchari English School Rooftop",
-      "description": "Three 615WP Longi N-Type bifacial double-glass solar panels paired with a 2KVA Sako E-SUN hybrid inverter, Suntree 1000V DC protection, Schneider AC breaker, and a 12.8V 200Ah LiFePO4 lithium battery (2.56 kWh)."
+      "description": "Three 615WP Longi N-Type bifacial double-glass solar panels mounted on the lab rooftop, paired with a 2KVA Sako E-SUN hybrid inverter, Suntree 1000V DC protection, Schneider AC breaker, and a 12.8V 200Ah LiFePO4 lithium battery (2.56 kWh)."
     },
     {
       "id": "community",
