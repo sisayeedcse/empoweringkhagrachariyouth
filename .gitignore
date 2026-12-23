@@ -1,4 +1,6 @@
-Resources/
+Resources/*
+!Resources/*.pptx
+!Resources/Curriculum for Empowering Youth.pdf
 local_data/
 __pycache__/
 *.pyc
